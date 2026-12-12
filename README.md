@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d914f416-f984-4fca-ac2f-38235551548e" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M6
+
 # IAPR-6- Module 6 - FoC
 ## 11. Implementation of the concept of pointer to function.
 ## 12. Implementation of programs using structure and union.
